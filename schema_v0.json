@@ -1,0 +1,54 @@
+{
+  "required_files": [
+    "telemetry.csv",
+    "control.csv",
+    "meta.json"
+  ],
+  "optional_files": [
+    "events.jsonl",
+    "video.mp4",
+    "frames_timestamp.csv"
+  ],
+  "telemetry_required_columns": [
+    "t_ns",
+    "lat",
+    "lon",
+    "alt",
+    "yaw_deg",
+    "pitch_deg",
+    "roll_deg",
+    "vel_x_mps",
+    "vel_y_mps",
+    "vel_z_mps",
+    "battery_percent",
+    "flight_mode",
+    "gps_signal_level",
+    "sat_count"
+  ],
+  "control_required_columns": [
+    "t_ns",
+    "vx_mps",
+    "vy_mps",
+    "vz_mps",
+    "yaw_rate_dps",
+    "control_mode"
+  ],
+  "meta_required_fields": [
+    "scene",
+    "building",
+    "floor",
+    "corridor_id",
+    "weather",
+    "time_of_day",
+    "schema_version"
+  ],
+  "scene_enum": [
+    "campus_indoor",
+    "park_outdoor"
+  ],
+  "min_rows": {
+    "telemetry.csv": 10,
+    "control.csv": 10
+  },
+  "timestamp_rule": "non_decreasing"
+}
